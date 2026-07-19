@@ -1,0 +1,5 @@
+Original: The quick brown fox jumps over the lazy dog.
+Humanized: The fast brown fox leaps over the sleepy dog.
+
+Original: This study demonstrates the efficacy of the treatment.
+Humanized: Our research shows that the treatment really works.
