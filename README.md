@@ -1,14 +1,14 @@
-# AI Text Humanizer
+# AI Humanizer
 
-Convert AI-generated text to natural human-like writing.
+Convert AI-generated text into natural, human-like writing while preserving meaning.
 
 ## Features
-- Rewrite AI text to sound natural
-- Multiple writing styles
-- Free and open-source
 
-## How to Use
-1. Open the Colab notebook
-2. Paste your AI-generated text
-3. Select your preferred style
-4. Click Humanize
+- Semantic understanding of input text
+- Context-aware rewriting
+- Natural variation in sentence structure
+- Human-like idioms and expressions
+- Maintains factual accuracy
+- Multiple paraphrase generation
+
+## Project Structure
